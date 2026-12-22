@@ -1,6 +1,6 @@
 # This is Recorder
 
-Ứng dụng quay màn hình Android viết lại hoàn toàn bằng Kotlin, dùng giao diện **Miuix** (Jetpack Compose). Ứng dụng hỗ trợ hai chế độ:
+Ứng dụng quay màn hình Android viết hoàn toàn bằng Kotlin, dùng giao diện **Miuix** (Jetpack Compose). Ứng dụng hỗ trợ hai chế độ:
 
 - **Chuẩn (MediaProjection)**: quay màn hình + âm thanh điện thoại / micrô / trộn cả hai.
 - **Screenrecord (ADB / Shizuku / root)**: quay bằng `screenrecord`, không cần hộp thoại cấp quyền MediaProjection cho video.
